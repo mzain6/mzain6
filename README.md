@@ -161,19 +161,11 @@ NLP-based classification system using **TF-IDF** and ML models to detect fake ne
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mzain6&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mzain6&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<div align="center"> <img height="170" src="https://streak-stats.demolab.com?user=mzain6&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=mzain6.mzain6&left_text=Profile%20Views&left_color=%23203a43&right_color=%2338bdf8" alt="Profile views" />
-
-</div>
-
+<img src="https://visitor-badge.laobi.icu/badge?page_id=mzain6.mzain6&left_text=Profile%20Views&left_color=%23203a43&right_color=%2338bdf8" alt="Profile views" /> </div>
 ---
 
 <div align="center">
