@@ -160,12 +160,17 @@ NLP-based classification system using **TF-IDF** and ML models to detect fake ne
 - ☁️ **AWS Academy Graduate**, Cloud Foundations
 
 ---
+## 📊 GitHub Stats
 
-<div align="center"> <img height="170" src="https://streak-stats.demolab.com?user=mzain6&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<div align="center">
+
+<img height="170" src="https://streak-stats.demolab.com?user=mzain6&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
 <br/><br/>
 
-<img src="https://visitor-badge.laobi.icu/badge?page_id=mzain6.mzain6&left_text=Profile%20Views&left_color=%23203a43&right_color=%2338bdf8" alt="Profile views" /> </div>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=mzain6.mzain6&left_text=Profile%20Views&left_color=%23203a43&right_color=%2338bdf8" alt="Profile views" />
+
+</div>
 ---
 
 <div align="center">
